@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/gabrielindustrialsolutions/static/css/main.49225c22.css",
-    "main.js": "/gabrielindustrialsolutions/static/js/main.355a309f.js",
-    "static/js/453.76d1b332.chunk.js": "/gabrielindustrialsolutions/static/js/453.76d1b332.chunk.js",
+    "main.js": "/gabrielindustrialsolutions/static/js/main.ba8f2fa7.js",
+    "static/js/453.40fa2d51.chunk.js": "/gabrielindustrialsolutions/static/js/453.40fa2d51.chunk.js",
     "static/media/OilandGas.jpg": "/gabrielindustrialsolutions/static/media/OilandGas.2f58b8de473261b63337.jpg",
     "static/media/ChemicalandPetrochemical.jpg": "/gabrielindustrialsolutions/static/media/ChemicalandPetrochemical.47de9600ae579adf1f6e.jpg",
     "static/media/agricultural.webp": "/gabrielindustrialsolutions/static/media/agricultural.6bdc590157998cd37d74.webp",
@@ -30,11 +30,11 @@
     "static/media/logo.svg": "/gabrielindustrialsolutions/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/gabrielindustrialsolutions/index.html",
     "main.49225c22.css.map": "/gabrielindustrialsolutions/static/css/main.49225c22.css.map",
-    "main.355a309f.js.map": "/gabrielindustrialsolutions/static/js/main.355a309f.js.map",
-    "453.76d1b332.chunk.js.map": "/gabrielindustrialsolutions/static/js/453.76d1b332.chunk.js.map"
+    "main.ba8f2fa7.js.map": "/gabrielindustrialsolutions/static/js/main.ba8f2fa7.js.map",
+    "453.40fa2d51.chunk.js.map": "/gabrielindustrialsolutions/static/js/453.40fa2d51.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.49225c22.css",
-    "static/js/main.355a309f.js"
+    "static/js/main.ba8f2fa7.js"
   ]
 }
