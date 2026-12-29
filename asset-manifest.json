@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/gabrielindustrialsolutions/static/css/main.49225c22.css",
-    "main.js": "/gabrielindustrialsolutions/static/js/main.ba8f2fa7.js",
+    "main.js": "/gabrielindustrialsolutions/static/js/main.cbe81f06.js",
     "static/js/453.40fa2d51.chunk.js": "/gabrielindustrialsolutions/static/js/453.40fa2d51.chunk.js",
     "static/media/OilandGas.jpg": "/gabrielindustrialsolutions/static/media/OilandGas.2f58b8de473261b63337.jpg",
     "static/media/ChemicalandPetrochemical.jpg": "/gabrielindustrialsolutions/static/media/ChemicalandPetrochemical.47de9600ae579adf1f6e.jpg",
@@ -27,14 +27,14 @@
     "static/media/flowmeasurement.avif": "/gabrielindustrialsolutions/static/media/flowmeasurement.d827837501847c65dc1b.avif",
     "static/media/watertreatment.avif": "/gabrielindustrialsolutions/static/media/watertreatment.4d47afe142564926c426.avif",
     "static/media/industrialvalve.avif": "/gabrielindustrialsolutions/static/media/industrialvalve.c5ff3a753e2f358189e4.avif",
-    "static/media/logo.svg": "/gabrielindustrialsolutions/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/gabrielindustrialsolutions/index.html",
+    "static/media/logo.svg": "/gabrielindustrialsolutions/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "main.49225c22.css.map": "/gabrielindustrialsolutions/static/css/main.49225c22.css.map",
-    "main.ba8f2fa7.js.map": "/gabrielindustrialsolutions/static/js/main.ba8f2fa7.js.map",
+    "main.cbe81f06.js.map": "/gabrielindustrialsolutions/static/js/main.cbe81f06.js.map",
     "453.40fa2d51.chunk.js.map": "/gabrielindustrialsolutions/static/js/453.40fa2d51.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.49225c22.css",
-    "static/js/main.ba8f2fa7.js"
+    "static/js/main.cbe81f06.js"
   ]
 }
