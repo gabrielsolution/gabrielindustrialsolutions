@@ -277,7 +277,7 @@ function Contact() {
           <div data-aos="fade-up" data-aos-delay="150">
             <iframe
               className="map-frame"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.8922780483063!2d77.5945623148222!3d12.9715989908409!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c0b8b5e7%3A0x9a7d8e6f7c8b9a0!2sIndustrial%20Area%2C%20India!5e0!3m2!1sen!2sin!4v1700000000000"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1506.3047408855875!2d77.7501848562212!3d8.71772972489469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0411625053c519%3A0xad791b361b359a4d!2sTirunelveli%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1798542126161!5m2!1sen!2sin"
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

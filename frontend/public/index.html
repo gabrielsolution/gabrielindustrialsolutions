@@ -48,6 +48,28 @@
   </noscript>
 
   <div id="root"></div>
+
+  <script>
+    (function () {
+      var base = '/gabrielindustrialsolutions';
+      var search = window.location.search;
+
+      if (search.startsWith('?/')) {
+        var route = search.substring(2).split('&')[0];
+
+        var decodedRoute = decodeURIComponent(route);
+
+        var newUrl =
+          base +
+          '/' +
+          decodedRoute +
+          window.location.hash;
+
+        window.history.replaceState(null, '', newUrl);
+      }
+    })();
+  </script>
+
 </body>
 
 </html>
