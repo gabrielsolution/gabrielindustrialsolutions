@@ -1,35 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <title>Redirecting...</title>
+  <meta charset="utf-8" />
+  <title>Redirecting...</title>
+  <script>
+    (function () {
+      var l = window.location;
+      // Custom domain root path: keep 0 path segments
+      var pathSegmentsToKeep = 0;
 
-    <script>
-        (function () {
-            var base = '/';
-            var path = window.location.pathname;
+      var path = l.pathname;
+      var route = path.replace(/^\//, '');
 
-            if (path.startsWith(base)) {
-                var route = path.substring(base.length);
+      var redirect =
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        '/' + '?/' + route + l.search + l.hash;
 
-                var redirect =
-                    base +
-                    '/?/' +
-                    route.replace(/^\//, '') +
-                    window.location.search +
-                    window.location.hash;
-
-                window.location.replace(redirect);
-            } else {
-                window.location.replace(base + '/');
-            }
-        })();
-    </script>
+      l.replace(redirect);
+    })();
+  </script>
 </head>
-
 <body>
-    Redirecting to Gabriel Industrial Solutions...
+  Redirecting to Gabriel Industrial Solutions...
 </body>
-
 </html>
