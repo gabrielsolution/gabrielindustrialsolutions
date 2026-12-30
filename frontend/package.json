@@ -2,7 +2,7 @@
   "name": "gabrielindustrialsolutions",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://gabrielsolution.github.io/gabrielindustrialsolutions",
+  "homepage": "https://www.gabrielsolution.com",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
