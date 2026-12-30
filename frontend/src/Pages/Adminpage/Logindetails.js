@@ -162,11 +162,11 @@ function Logindetails() {
 
         <div className="container mt-5">
 
-            <div className="d-flex align-items-center justify-content-between mb-4">
+            <div className="row mb-4">
 
-                <h4>Login Details</h4>
+                <div className='col-md-6 col-lg-6'><h4>Login Details</h4></div>
 
-                <input
+                <div className='col-md-6 col-lg-6 d-flex justify-content-lg-end'><input
                     type="text"
                     className="form-control w-auto"
                     placeholder="Search by email"
@@ -175,7 +175,7 @@ function Logindetails() {
                         setSearch(e.target.value);
                         setCurrentPage(1);
                     }}
-                />
+                /></div>
 
             </div>
 
@@ -257,9 +257,9 @@ function Logindetails() {
 
             </div>
 
-            <div className="d-flex justify-content-between align-items-center">
+            <div className="row align-items-center">
 
-                <div className="d-flex align-items-center">
+                <div className="col-md-4 col-lg-4 d-flex align-items-center">
 
                     <label className="me-2">Show</label>
 
@@ -280,11 +280,11 @@ function Logindetails() {
 
                 </div>
 
-                <div>
+                <div className='col-md-4 col-lg-4'>
                     Showing {startEntry} to {endEntry} of {totalItems} entries
                 </div>
 
-                <div className="d-flex align-items-center">
+                <div className="col-md-4 col-lg-4 d-flex align-items-center justify-content-lg-end">
 
                     <span className="me-3">
                         Page {currentPage} of {totalPages}

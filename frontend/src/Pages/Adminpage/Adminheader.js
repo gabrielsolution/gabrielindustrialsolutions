@@ -19,7 +19,14 @@ function Adminheader({ isOpen, onClose, onOpen }) {
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <span className="navbar-brand mb-0 h1">Admin</span>
+        <span className="h1 fw-bold d-flex align-items-end" style={{ color: '#082964' }}>
+          <img
+              src={require("../../assets/img/gabrielogos.png")}
+              alt="Gabriel_Industrial_Solutions"
+              style={{ height: "40px" }}
+              className="me-2"
+            />
+          Admin</span>
       </nav>
 
       {/* ===== BACKDROP (mobile only) ===== */}
