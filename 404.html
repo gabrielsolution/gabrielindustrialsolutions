@@ -1,23 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Redirecting...</title>
-  <script>
-    (function () {
-      var path = window.location.pathname;
-      var search = window.location.search;
-      var hash = window.location.hash;
+    <meta charset="utf-8" />
+    <title>Redirecting...</title>
 
-      var redirect =
-        '/?/' +
-        encodeURIComponent(path + search + hash);
+    <script>
+        (function () {
+            var base = '/gabrielindustrialsolutions';
+            var path = window.location.pathname;
 
-      window.location.replace(redirect);
-    })();
-  </script>
+            if (path.startsWith(base)) {
+                var route = path.substring(base.length);
+
+                var redirect =
+                    base +
+                    '/?/' +
+                    route.replace(/^\//, '') +
+                    window.location.search +
+                    window.location.hash;
+
+                window.location.replace(redirect);
+            } else {
+                window.location.replace(base + '/');
+            }
+        })();
+    </script>
 </head>
+
 <body>
-  Redirecting...
+    Redirecting to Gabriel Industrial Solutions...
 </body>
+
 </html>
