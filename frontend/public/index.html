@@ -51,20 +51,23 @@
 
   <script>
     (function () {
-  var search = window.location.search;
+      var base = '/gabrielindustrialsolutions';
+      var search = window.location.search;
 
-  if (search.startsWith('?/')) {
-    var route = decodeURIComponent(search.substring(2));
+      if (search.startsWith('?/')) {
+        var route = search.substring(2).split('&')[0];
 
-    var url = new URL(route, window.location.origin);
+        var decodedRoute = decodeURIComponent(route);
 
-    window.history.replaceState(
-      null,
-      '',
-      url.pathname + url.search + url.hash
-    );
-  }
-})();
+        var newUrl =
+          base +
+          '/' +
+          decodedRoute +
+          window.location.hash;
+
+        window.history.replaceState(null, '', newUrl);
+      }
+    })();
   </script>
 
 </body>
