@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-5(s%x%3x76&6kjf5bb9#ohnc6!vj1e5hbbb+i!#t2)8nys5c(f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['www.gabrielsolution.com', 'gabrielsolution.com', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['www.gabrielsolution.com', 'gabrielsolution.com']
 
 
 # Application definition
@@ -134,7 +134,7 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 CORS_ALLOW_ALL_ORIGINS = True
-CSRF_TRUSTED_ORIGINS = ["https://www.gabrielsolution.com"]
+CSRF_TRUSTED_ORIGINS = ["https://www.gabrielsolution.com",'https://gabrielsolution.com',]
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
