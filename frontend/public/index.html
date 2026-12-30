@@ -50,24 +50,13 @@
   <div id="root"></div>
 
   <script>
-    (function () {
-      var base = '/';
-      var search = window.location.search;
-
-      if (search.startsWith('?/')) {
-        var route = search.substring(2).split('&')[0];
-
-        var decodedRoute = decodeURIComponent(route);
-
-        var newUrl =
-          base +
-          '/' +
-          decodedRoute +
-          window.location.hash;
-
-        window.history.replaceState(null, '', newUrl);
-      }
-    })();
+   (function(){
+  var redirectPath = sessionStorage.redirect;
+  delete sessionStorage.redirect;
+  if (redirectPath && redirectPath !== location.href) {
+    history.replaceState(null, null, redirectPath.replace(location.origin, ''));
+  }
+})();
   </script>
 
 </body>
