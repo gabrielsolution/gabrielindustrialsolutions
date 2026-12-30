@@ -133,7 +133,7 @@ STATIC_URL = 'static/'
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_ALL_ORIGINS = ["https://www.gabrielsolution.com"]
 CSRF_TRUSTED_ORIGINS = ["https://www.gabrielsolution.com"]
 
 # Email
